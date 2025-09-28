@@ -28,7 +28,7 @@ public class Afficher extends javax.swing.JFrame {
         taAfficher.setEditable(false);
         taAfficher.setCaretColor(taAfficher.getBackground());
         // 3. LECTURE ET AFFICHAGE DU CONTENU DU FICHIER
-        try (FileReader fr = new FileReader("monFichier.txt"); // objet fr pour lire le fichier
+        try (FileReader fr = new FileReader("Responsable.txt"); // objet fr pour lire le fichier
                  BufferedReader br = new BufferedReader(fr)) {       // objet br pour lire plus vite
 
             String ligne;  // variable pour stocker chaque ligne
@@ -69,7 +69,7 @@ public class Afficher extends javax.swing.JFrame {
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
         jLabel1.setFont(new java.awt.Font("Segoe Print", 1, 18)); // NOI18N
-        jLabel1.setText("RESPONSABLES ENREGISTRER");
+        jLabel1.setText("CHEFS DE FAMILLE ENREGISTRER");
 
         taAfficher.setColumns(20);
         taAfficher.setRows(5);
@@ -113,12 +113,12 @@ public class Afficher extends javax.swing.JFrame {
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
-                .addContainerGap(117, Short.MAX_VALUE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addComponent(jLabel1)
-                .addGap(144, 144, 144)
+                .addGap(112, 112, 112)
                 .addComponent(btnSuprimer)
                 .addContainerGap())
-            .addComponent(jScrollPane1, javax.swing.GroupLayout.Alignment.TRAILING)
+            .addComponent(jScrollPane1, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, 650, Short.MAX_VALUE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -161,7 +161,7 @@ public class Afficher extends javax.swing.JFrame {
                 JOptionPane.YES_NO_OPTION
         );
         if (choix == JOptionPane.YES_OPTION) {
-            try (var fw = new FileWriter("monFichier.txt", false); // true = ne pas ecraser
+            try (var fw = new FileWriter("Responsable.txt", false); // true = ne pas ecraser
                      BufferedWriter bw = new BufferedWriter(fw)) {
 
                 bw.write("");

@@ -339,7 +339,7 @@ public class Ajouter extends javax.swing.JFrame {
         LocalTime heureActuelle = LocalTime.now();
         
         //         1. CRÉATION D'UN FICHIER .TXT 
-        File fichier = new File("monFichier.txt");
+        File fichier = new File("Responsable.txt");
 
         if (!fichier.exists()) {
             try {
@@ -424,11 +424,11 @@ public class Ajouter extends javax.swing.JFrame {
         return;
     }
     
-    try (var fw = new FileWriter("monFichier.txt",true); 
+    try (var fw = new FileWriter("Responsable.txt",true); 
          BufferedWriter bw = new BufferedWriter(fw)) {
     
         bw.write(ligne);      
-        JOptionPane.showMessageDialog(this, "Enregistrer avec succes !", "Enregistrement", JOptionPane.INFORMATION_MESSAGE);
+        JOptionPane.showMessageDialog(this, "informations eregistrée avec succes !", "Enregistrement", JOptionPane.INFORMATION_MESSAGE);
         
     } catch (IOException e) {
         JOptionPane.showMessageDialog(this, "Erreur lors de l'écriture : " + e.getMessage(), "Erreur", JOptionPane.ERROR_MESSAGE);
